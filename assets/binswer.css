@@ -1,0 +1,54 @@
+window.binswer, .binswer .home {
+    background: #222226;
+    color: #e7e5e9;
+}
+.binswer headerbar { background: #28282d; border-bottom: 1px solid #3c3b42; }
+.binswer .tabstrip > header { background: #28282d; padding: 4px 8px; border: 0; }
+.binswer .tabstrip > header tab {
+    min-height: 29px;
+    margin: 0 2px;
+    padding: 0 4px 0 9px;
+    border: 1px solid transparent;
+    border-radius: 4px;
+    box-shadow: none;
+    color: #bbb8c1;
+}
+.binswer .tabstrip > header tab:checked {
+    background: #34333a;
+    border-color: #494650;
+    color: #f0eef2;
+}
+.binswer .tabstrip > header tab:hover { background: #36353b; }
+.binswer .tabstrip button { color: #c9c6cf; }
+.binswer .tabstrip button:hover { background: #444149; color: #f0eef2; }
+.binswer .toolbar {
+    padding: 7px 9px;
+    background: #2a2a2f;
+    border-top: 1px solid #3c3b42;
+    border-bottom: 1px solid #3c3b42;
+}
+.binswer button, .binswer entry {
+    border-radius: 4px;
+    background-image: none;
+    box-shadow: none;
+}
+.binswer .toolbar button {
+    min-height: 30px;
+    color: #e1dee6;
+    background: #303037;
+    border: 1px solid #44434b;
+}
+.binswer .toolbar button:hover { background: #3a3941; }
+.binswer .toolbar button:disabled { color: #8d8993; background: #2c2c32; }
+.binswer .toolbar button.blocker:checked { border-color: #756486; }
+.binswer .toolbar .nav { min-width: 29px; }
+.binswer entry {
+    min-height: 30px;
+    border: 1px solid #49474f;
+    background: #202024;
+    color: #e7e5eb;
+}
+.binswer entry:focus-within { border-color: #927ca6; box-shadow: none; }
+.binswer entry progress { background-color: #927ca6; border: 0; }
+.binswer .home entry { background: #2a2a2f; min-height: 39px; padding: 0 9px; }
+.binswer .status { padding: 7px 11px; background: #363135; color: #f2e7ec; }
