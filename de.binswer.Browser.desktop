@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=binswer
+Comment=Lightweight web browser
+Comment[de]=Schlanker Webbrowser
+Exec=binswer
+Icon=de.binswer.Browser
+Terminal=false
+StartupNotify=true
+Categories=Network;WebBrowser;

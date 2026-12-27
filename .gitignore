@@ -1,0 +1,15 @@
+/build/
+*.o
+*.core
+*.log
+.env
+.env.*
+*.pem
+*.key
+preferences.ini
+cookies.sqlite*
+Cookies
+.DS_Store
+
+/windows/bin/
+/windows/obj/
